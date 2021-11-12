@@ -20,3 +20,24 @@
 | `author_id` | integer| null: false | indexed, foreign_key |
 | `created_at` | datetime | null: false |   |
 | `created_at` | datetime | null: false |   |
+
+`comments`
+| column  |  data type | constraints  | details  |
+|---|---|---|---|
+| `id`  |  integer | null: false | primary key  |
+| `body`  |  text | null: false |   |
+| `commenter_id` | integer| null: false | foreign_key |
+| `story_id` | integer| null: false | indexed, foreign_key |
+| `created_at` | datetime | null: false |   |
+| `created_at` | datetime | null: false |   |
+
+`claps`
+| column  |  data type | constraints  | details  |
+|---|---|---|---|
+| `id`  |  integer | null: false | primary key  |
+| `body`  |  text | null: false |   |
+| `clapper_id` | integer| null: false | indexed, foreign_key |
+| `story_id` | integer| null: false | indexed, foreign_key |
+| `comment_id` | integer|  | foreign_key |
+| `created_at` | datetime | null: false |   |
+| `created_at` | datetime | null: false |   |
