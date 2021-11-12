@@ -10,3 +10,13 @@
 | `session_token` | string | null: false |   |
 | `created_at` | datetime | null: false |   |
 | `created_at` | datetime | null: false |   |
+
+`stories`
+| column  |  data type | constraints  | details  |
+|---|---|---|---|
+| `id`  |  integer | null: false | primary key  |
+| `title`  |  string | null: false |  indexed |
+| `body`  |  text | null: false |   |
+| `author_id` | integer| null: false | indexed, foreign_key |
+| `created_at` | datetime | null: false |   |
+| `created_at` | datetime | null: false |   |
