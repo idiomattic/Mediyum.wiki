@@ -31,6 +31,15 @@
 | `created_at` | datetime | null: false |   |
 | `created_at` | datetime | null: false |   |
 
+`follows`
+| column  |  data type | constraints  | details  |
+|---|---|---|---|
+| `id`  |  integer | null: false | primary key  |
+| `follower_id` | integer| null: false | indexed, foreign_key |
+| `followee_id` | integer| null: false | indexed, foreign_key |
+| `created_at` | datetime | null: false |   |
+| `created_at` | datetime | null: false |   |
+
 `claps`
 | column  |  data type | constraints  | details  |
 |---|---|---|---|
