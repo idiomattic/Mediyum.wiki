@@ -44,7 +44,6 @@
 | column  |  data type | constraints  | details  |
 |---|---|---|---|
 | `id`  |  integer | null: false | primary key  |
-| `body`  |  text | null: false |   |
 | `clapper_id` | integer| null: false | indexed, foreign_key |
 | `story_id` | integer| null: false | indexed, foreign_key |
 | `comment_id` | integer|  | foreign_key |
