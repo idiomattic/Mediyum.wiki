@@ -1,4 +1,4 @@
-Welcome to the Schmedium wiki!
+Welcome to the Schmedium wiki!  This is a full-stack functional clone of medium.com, a site which allows writers, both amateur and professional, to post stories in the familiar format of blog posts.
 
 * [MVP List](https://github.com/matthewlese/MediumClone/wiki/MVP-List)
 
