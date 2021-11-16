@@ -26,11 +26,23 @@
 
 `comments`
 
+>Save Comment to Story: `POST /api/stories/:story_id/comments`
 
+>Update Specific Comment: `PATCH /api/comments/:id`
+
+>Delete Specific Comment: `DELETE /api/comments/:id`
 
 
 `follows`
 
+>Follow Specific User: `POST /api/users/:user_id/follows`
+
+>Unfollow Specific User: `DELETE /api/follows/:id`
+
 
 `claps`
+
+>Clap Specific Story/Comment: `POST /api/stories/:story_id/claps`
+
+>Delete Specific Clap: `DELETE /api/comments/:id`
 
