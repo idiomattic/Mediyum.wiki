@@ -2,29 +2,28 @@
 
 ### HTTP Requests
 
-> Method: GET / root
+> GET / root
 
 ### API Requests
-
-`users`
-
+`session`
+> GET /api/
 
 ***
+`users`
+> GET /api/
 
+***
 `stories`
 
 
 ***
-
 `comments`
 
 
 ***
-
 `follows`
 
 
 ***
-
 `claps`
 
