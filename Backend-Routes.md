@@ -2,9 +2,29 @@
 
 ### HTTP Requests
 
-> Method: GET
+> Method: GET / root
 
-> Path: root
+### API Requests
 
-### API Routes
+`users`
+
+
+***
+
+`stories`
+
+
+***
+
+`comments`
+
+
+***
+
+`follows`
+
+
+***
+
+`claps`
 
