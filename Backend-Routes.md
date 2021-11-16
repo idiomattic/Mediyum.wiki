@@ -6,8 +6,8 @@
 ***
 ### API Requests
 `session`
-> GET /api/
-
+> POST to /api/session
+> DELETE to /api/session
 `users`
 > GET /api/
 
