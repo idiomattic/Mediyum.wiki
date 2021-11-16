@@ -2,8 +2,8 @@
 
 ### HTTP Requests
 
-> * Method: GET
-> * Path: root
+> Method: GET
+> Path: root
 
 ### API Routes
 
