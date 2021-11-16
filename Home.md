@@ -5,3 +5,7 @@ Welcome to the Schmedium wiki!
 [Schema](https://github.com/matthewlese/MediumClone/wiki/Schema)
 
 [Sample State Shape](https://github.com/matthewlese/MediumClone/wiki/State-Shape)
+
+[Backend Routes](https://github.com/matthewlese/MediumClone/wiki/Backend-Routes)
+
+[Frontend Routes](https://github.com/matthewlese/MediumClone/wiki/Frontend-Routes)
