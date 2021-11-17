@@ -64,4 +64,4 @@
 | `created_at` | datetime | null: false |   |
 * `belongs_to :clapper` (through clapper_id)
 * `belongs_to :story` (through story_id)
-* `belongs_to :comment` (through comment_id)
+* `belongs_to :comment, optional: true` (through comment_id)
