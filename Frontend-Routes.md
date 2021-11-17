@@ -1,32 +1,32 @@
 ## Frontend Routes
 
-* `/`
+* ## `/`
   * `Hello` renders story previews and welcome information for guests.
   * `SessionForm`, `StoriesIndex`
 ***
 
-* `/signin`
+* ## `/signin`
   * `SessionForm` redirects to user feed on successful sign-in or sign-up submission.
 ***
 
-* `/feed`
+* ## `/feed`
   * `Feed` renders homepage for users with valid session.
   * `StoriesIndex`
 ***
 
-* `/users/:userId`
+* ## `/users/:userId`
   * `Profile` renders relevant information and stories of a specified user.
   * `StoriesIndex`
 ***
 
-* `/stories/new`
+* ## `/stories/new`
   * `StoryForm` renders form for writing and publishing new story.
 ***
 
-* `/stories/:storyId`
+* ## `/stories/:storyId`
   * `StoryShow` renders full content for specific story. 
   * `CommentsIndex`, `ClapsIndex`
 ***
 
-* `/stories/:storyId/edit`
+* ## `/stories/:storyId/edit`
   * `StoryForm` renders form for editing an existing story.
