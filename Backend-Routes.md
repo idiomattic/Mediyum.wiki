@@ -1,48 +1,48 @@
 ## Backend Routes
 
-### HTML
+# HTML
 
->`GET StaticPagesController#root`
+`GET StaticPagesController#root`
 ***
-### API Requests
-`session`
->Sign In: `POST /api/session`
+# API Requests
+## `session`
+* `POST /api/session` - Sign In
 
->Sign Out: `DELETE /api/session`
+* `DELETE /api/session` - Sign Out
 
-`users`
->Sign Up: `POST /api/users`
+## `users`
+* `POST /api/users` - Sign Up
 
-`stories`
->Return Stories Filtered by Params: `GET /api/stories`
+## `stories`
+* `GET /api/stories` - Return Stories Filtered by Params
 
->Return Specific Story: `GET /api/stories/:id`
+* `GET /api/stories/:id` - Return Specific Story
 
->Publish New Story: `POST /api/stories`
+* `POST /api/stories` - Publish New Story
 
->Update Specific Story: `PATCH /api/stories/:id`
+* `PATCH /api/stories/:id` - Update Specific Story
 
->Delete Specific Story: `DELETE /api/stories/:id`
+* `DELETE /api/stories/:id` - Delete Specific Story
 
-`comments`
+## `comments`
 
->Save Comment to Story: `POST /api/stories/:story_id/comments`
+* `POST /api/stories/:story_id/comments` - Save Comment to Story
 
->Update Specific Comment: `PATCH /api/comments/:id`
+* `PATCH /api/comments/:id` - Update Specific Comment
 
->Delete Specific Comment: `DELETE /api/comments/:id`
-
-
-`follows`
-
->Follow Specific User: `POST /api/users/:user_id/follows`
-
->Unfollow Specific User: `DELETE /api/follows/:id`
+* `DELETE /api/comments/:id` - Delete Specific Comment
 
 
-`claps`
+## `follows`
 
->Clap Specific Story/Comment: `POST /api/stories/:story_id/claps`
+* `POST /api/users/:user_id/follows` - Follow Specific User
 
->Delete Specific Clap: `DELETE /api/comments/:id`
+* `DELETE /api/follows/:id` - Unfollow Specific User
+
+
+## `claps`
+
+* `POST /api/stories/:story_id/claps` - Clap Specific Story/Comment
+
+* `DELETE /api/comments/:id` - Delete Specific Clap
 
