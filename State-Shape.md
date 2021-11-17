@@ -29,7 +29,7 @@
     comments: {
         141: {
            id: 141,
-           body: 'The second book makes me look very smart, and I don't even have to read it.  Thanks!',
+           body: 'The second book makes me look very smart.  Thanks!',
            commenterId: 41,
            storyId: 1
         }
@@ -57,3 +57,6 @@
   },
   session: { currentUserId: 41 }
 }
+```
+
+`claps` and `follows` are joins tables
