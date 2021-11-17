@@ -25,7 +25,7 @@
 | `author_id` | integer| null: false | indexed, foreign_key |
 | `created_at` | datetime | null: false |   |
 | `created_at` | datetime | null: false |   |
-* `belongs_to :author` (through author_id)
+* `belongs_to :author` (through `author_id`)
 * `has_many :comments`
 * `has_many :claps`
 
@@ -38,8 +38,8 @@
 | `story_id` | integer| null: false | indexed, foreign_key |
 | `created_at` | datetime | null: false |   |
 | `created_at` | datetime | null: false |   |
-* `belongs_to :commenter` (through commenter_id)
-* `belongs_to :story` (through story_id)
+* `belongs_to :commenter` (through `commenter_id`)
+* `belongs_to :story` (through `story_id`)
 
 ## `follows`
 | column  |  data type | constraints  | details  |
@@ -49,8 +49,8 @@
 | `followee_id` | integer| null: false | indexed, foreign_key |
 | `created_at` | datetime | null: false |   |
 | `created_at` | datetime | null: false |   |
-* `belongs_to :follower` (through follower_id)
-* `belongs_to :followee` (through followee_id)
+* `belongs_to :follower` (through `follower_id`)
+* `belongs_to :followee` (through `followee_id`)
 * `has_many :claps`
 
 ## `claps`
@@ -62,6 +62,6 @@
 | `comment_id` | integer|  | foreign_key |
 | `created_at` | datetime | null: false |   |
 | `created_at` | datetime | null: false |   |
-* `belongs_to :clapper` (through clapper_id)
-* `belongs_to :story` (through story_id)
-* `belongs_to :comment, optional: true` (through comment_id)
+* `belongs_to :clapper` (through `clapper_id`)
+* `belongs_to :story` (through `story_id`)
+* `belongs_to :comment, optional: true` (through `comment_id`)
