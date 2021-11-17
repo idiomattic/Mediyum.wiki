@@ -1,6 +1,6 @@
 ## Database Schema
 
-`users`
+## `users`
 | column  |  data type | constraints  | details  |
 |---|---|---|---|
 | `id`  |  integer | null: false | primary key  |
@@ -10,8 +10,13 @@
 | `session_token` | string | null: false |   |
 | `created_at` | datetime | null: false |   |
 | `created_at` | datetime | null: false |   |
+* `has_many :stories`
+* `has_many :comments`
+* `has_many :follows`
+* `has_many :followers`
+* `has_many :claps`
 
-`stories`
+## `stories`
 | column  |  data type | constraints  | details  |
 |---|---|---|---|
 | `id`  |  integer | null: false | primary key  |
@@ -20,8 +25,11 @@
 | `author_id` | integer| null: false | indexed, foreign_key |
 | `created_at` | datetime | null: false |   |
 | `created_at` | datetime | null: false |   |
+* `belongs_to :author` (through author_id)
+* `has_many :comments`
+* `has_many :claps`
 
-`comments`
+## `comments`
 | column  |  data type | constraints  | details  |
 |---|---|---|---|
 | `id`  |  integer | null: false | primary key  |
@@ -30,8 +38,10 @@
 | `story_id` | integer| null: false | indexed, foreign_key |
 | `created_at` | datetime | null: false |   |
 | `created_at` | datetime | null: false |   |
+* `belongs_to :commenter` (through commenter_id)
+* `belongs_to :story` (through story_id)
 
-`follows`
+## `follows`
 | column  |  data type | constraints  | details  |
 |---|---|---|---|
 | `id`  |  integer | null: false | primary key  |
@@ -39,8 +49,11 @@
 | `followee_id` | integer| null: false | indexed, foreign_key |
 | `created_at` | datetime | null: false |   |
 | `created_at` | datetime | null: false |   |
+* `belongs_to :follower` (through follower_id)
+* `belongs_to :followee` (through followee_id)
+* `has_many :claps`
 
-`claps`
+## `claps`
 | column  |  data type | constraints  | details  |
 |---|---|---|---|
 | `id`  |  integer | null: false | primary key  |
@@ -49,3 +62,6 @@
 | `comment_id` | integer|  | foreign_key |
 | `created_at` | datetime | null: false |   |
 | `created_at` | datetime | null: false |   |
+* `belongs_to :clapper` (through clapper_id)
+* `belongs_to :story` (through story_id)
+* `belongs_to :comment` (through comment_id)
