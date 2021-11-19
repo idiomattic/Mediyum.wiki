@@ -1,5 +1,5 @@
 # MVP List
-Schmedium is a clone of Medium, which is a site where anyone can share their ideas, interests, and curiosities to the world.
+Mediyumm is a food-themed functional clone of Medium, which is a site where anyone can share their ideas, interests, and curiosities to the world.
 
 ### 1. Hosting site on Heroku (11/19/21)
 ### 2. New account creation, login, and guest/demo login (11/22/21, 2 days)
