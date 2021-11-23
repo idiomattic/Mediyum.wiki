@@ -5,10 +5,6 @@
   * `SessionForm`, `StoriesIndex`
 ***
 
-* ## `/signin`
-  * `SessionForm` redirects to user feed on successful sign-in or sign-up submission.
-***
-
 * ## `/feed`
   * `Feed` renders homepage for users with valid session.
   * `StoriesIndex`
