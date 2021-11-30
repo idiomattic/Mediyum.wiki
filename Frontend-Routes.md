@@ -15,6 +15,10 @@
   * `StoriesIndex`
 ***
 
+* ## `/users/:userId/followers`
+  * `FollowsIndex` renders snapshot of users who follow selected user.
+***
+
 * ## `/stories/new`
   * `StoryForm` renders form for writing and publishing new story.
 ***
