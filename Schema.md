@@ -53,15 +53,15 @@
 * `belongs_to :followee` (through `followee_id`)
 * `has_many :claps`
 
-## `claps`
+## `yums`
 | column  |  data type | constraints  | details  |
 |---|---|---|---|
 | `id`  |  integer | null: false | primary key  |
-| `clapper_id` | integer| null: false | indexed, foreign_key |
+| `yummer_id` | integer| null: false | indexed, foreign_key |
 | `story_id` | integer|  | indexed, foreign_key |
 | `comment_id` | integer|  | foreign_key |
 | `created_at` | datetime | null: false |   |
 | `created_at` | datetime | null: false |   |
-* `belongs_to :clapper` (through `clapper_id`)
+* `belongs_to :yummer` (through `yummer_id`)
 * `belongs_to :story, optional: true` (through `story_id`)
 * `belongs_to :comment, optional: true` (through `comment_id`)
