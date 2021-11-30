@@ -52,7 +52,6 @@
 | `created_at` | datetime | null: false |   |
 * `belongs_to :follower` (through `follower_id`)
 * `belongs_to :followee` (through `followee_id`)
-* `has_many :claps`
 
 ## `yums`
 | column  |  data type | constraints  | details  |
