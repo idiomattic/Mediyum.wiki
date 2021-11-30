@@ -14,7 +14,7 @@
 * `has_many :comments`
 * `has_many :follows`
 * `has_many :followers`
-* `has_many :claps`
+* `has_many :yums`
 
 ## `stories`
 | column  |  data type | constraints  | details  |
@@ -27,7 +27,7 @@
 | `created_at` | datetime | null: false |   |
 * `belongs_to :author` (through `author_id`)
 * `has_many :comments`
-* `has_many :claps`
+* `has_many :yums`
 
 ## `comments`
 | column  |  data type | constraints  | details  |
@@ -40,6 +40,7 @@
 | `created_at` | datetime | null: false |   |
 * `belongs_to :commenter` (through `commenter_id`)
 * `belongs_to :story` (through `story_id`)
+* `has_many :yums`
 
 ## `follows`
 | column  |  data type | constraints  | details  |
